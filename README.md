@@ -1,6 +1,6 @@
 # Coil Garden
 
-Coil Garden은 20×20 정원에서 뱀을 움직이며 열매를 모으는 브라우저 게임입니다. HTML5 Canvas와 Vanilla JavaScript를 사용하며, PC 키보드와 모바일 터치로 플레이할 수 있습니다.
+Coil Garden은 20×20 정원에서 초록 뱀을 움직이며 사과를 모으는 브라우저 게임입니다. HTML5 Canvas와 Vanilla JavaScript를 사용하며, PC 키보드와 모바일 터치로 플레이할 수 있습니다.
 
 [Coil Garden 플레이](https://kjw200810-coder.github.io/coil-garden/) · [GitHub 저장소](https://github.com/kjw200810-coder/coil-garden)
 
@@ -17,7 +17,7 @@ npm start
 ## 게임 방법
 
 1. 홈에서 난이도를 선택하고 **시작**을 누릅니다.
-2. 열매를 먹을 때마다 몸이 한 칸 늘고 10점을 얻습니다.
+2. 사과를 먹을 때마다 몸이 한 칸 늘고 10점을 얻습니다.
 3. 벽이나 몸에 부딪히면 게임이 끝나고, 보드를 모두 채우면 승리합니다. 결과 화면에서 **다시 시작** 또는 **홈**을 선택할 수 있습니다.
 
 | 조작 | 키 또는 입력 |
