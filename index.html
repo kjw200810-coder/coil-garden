@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ef">
+  <title>Coil Garden</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <main class="game">
+    <header>
+      <h1>Coil Garden</h1>
+      <p>뱀을 움직여 정원의 열매를 모으세요.</p>
+    </header>
+
+    <div class="scoreboard">
+      <dl class="stat">
+        <dt>현재 점수</dt>
+        <dd id="score">0</dd>
+      </dl>
+      <dl class="stat">
+        <dt>최고 기록</dt>
+        <dd id="best-score">0</dd>
+      </dl>
+      <div class="stat">
+        <label for="difficulty">난이도</label>
+        <select id="difficulty" disabled>
+          <option value="easy">쉬움</option>
+          <option value="normal" selected>보통</option>
+          <option value="hard">어려움</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="board">
+      <canvas id="board" tabindex="0" aria-label="20×20 게임 보드" aria-describedby="controls">
+        20×20 게임 보드를 표시하려면 Canvas를 지원하는 브라우저가 필요합니다.
+      </canvas>
+    </div>
+
+    <footer>
+      <p class="game-status" role="status" id="game-status">시작 대기</p>
+      <div class="game-actions">
+        <button id="game-action" type="button" disabled aria-describedby="controls">시작</button>
+        <button id="go-home" class="secondary-button" type="button" hidden>홈</button>
+      </div>
+      <div class="direction-controls" role="group" aria-label="이동 방향">
+        <button type="button" data-direction="left" aria-label="왼쪽" disabled>←</button>
+        <button type="button" data-direction="up" aria-label="위쪽" disabled>↑</button>
+        <button type="button" data-direction="down" aria-label="아래쪽" disabled>↓</button>
+        <button type="button" data-direction="right" aria-label="오른쪽" disabled>→</button>
+      </div>
+      <p id="controls">보드에서 방향키 또는 WASD로 이동하고, Space로 일시정지하거나 재개하세요.
+        <span class="touch-hint">터치 화면에서는 보드를 밀거나 방향 버튼을 누르세요.</span>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>

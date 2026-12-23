@@ -1,0 +1,170 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #173f36;
+  background: #f7f6ef;
+}
+
+body {
+  margin: 0;
+}
+
+.game {
+  width: min(560px, calc(100% - 32px));
+  margin-inline: auto;
+  padding-block: clamp(24px, 5vw, 56px);
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+header p,
+footer p {
+  margin: 0.625rem 0 0;
+  color: #486056;
+  line-height: 1.5;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: 24px 12px;
+}
+
+.stat {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 0;
+  padding: 10px clamp(8px, 2vw, 16px);
+  border: 1px solid #d0dacc;
+  border-radius: 12px;
+  background: #fffef8;
+}
+
+.stat dt,
+.stat label {
+  display: block;
+  font-size: 0.875rem;
+}
+
+.stat dd,
+.stat select {
+  margin: 4px 0 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.stat select {
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  opacity: 1;
+}
+
+.board {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #173f36;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+canvas.is-playing {
+  touch-action: pinch-zoom;
+}
+
+.board:focus-within {
+  outline: 3px solid #20634f;
+  outline-offset: 3px;
+}
+
+footer .game-status {
+  margin: 0 0 8px;
+  color: #173f36;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.game-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.game-actions button {
+  flex: 1;
+}
+
+.direction-controls,
+.touch-hint {
+  display: none;
+}
+
+@media (max-width: 768px), (any-pointer: coarse) {
+  .direction-controls {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .direction-controls button {
+    width: 52px;
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 1.25rem;
+    touch-action: manipulation;
+  }
+
+  .touch-hint {
+    display: inline;
+  }
+}
+
+.secondary-button {
+  border: 1px solid #b2c6b8;
+  background: #fffef8;
+  color: #173f36;
+}
+
+button {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: #173f36;
+  color: #fffef8;
+  font: inherit;
+  font-weight: 700;
+}
+
+button:disabled {
+  background: #dbe5da;
+  color: #456052;
+}
+
+:focus-visible {
+  outline: 3px solid #20634f;
+  outline-offset: 3px;
+}
