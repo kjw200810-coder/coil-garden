@@ -43,7 +43,7 @@ npm test
 
 PowerShell에서 npm 스크립트 실행이 제한되면 `npm.cmd test`를 사용하세요. Node.js 내장 테스트가 게임 규칙, 상태 전이, 난이도, 저장 예외, 스와이프 판정을 검증합니다.
 
-Chrome에서 Windows PC 키보드, 마우스, 탭 전환을 확인했고, 터치 에뮬레이션에서 모바일 조작과 360·768·1440 CSS px 배치를 확인했습니다. 실제 iOS·Android 기기, Edge 및 다른 브라우저 엔진, 스크린 리더 실사용 검증은 남아 있습니다. 기준별 결과는 [개발 상태](current_status.md)에 기록했습니다.
+공개 사이트에서 Windows용 Edge·Chrome·Firefox Nightly와 Playwright WebKit을 검증했습니다. 360·768·1440 CSS px 레이아웃, 키보드·터치 조작과 새로고침 후 최고 기록 복원을 환경별로 확인했습니다. WebKit은 iPhone 화면과 탭 입력을 에뮬레이션했습니다. 실제 iOS·Android 기기, Safari 앱 및 스크린 리더 실사용은 미검증입니다. 환경별 결과는 [개발 상태](current_status.md)에 기록했습니다.
 
 ## 프로젝트 구조
 
