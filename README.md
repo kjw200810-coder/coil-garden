@@ -2,7 +2,9 @@
 
 Coil Garden은 20×20 정원에서 뱀을 움직이며 열매를 모으는 브라우저 게임입니다. HTML5 Canvas와 Vanilla JavaScript를 사용하며, PC 키보드와 모바일 터치로 플레이할 수 있습니다.
 
-## 실행
+[Coil Garden 플레이](https://kjw200810-coder.github.io/coil-garden/) · [GitHub 저장소](https://github.com/kjw200810-coder/coil-garden)
+
+## 로컬 실행
 
 Node.js가 설치된 환경에서 프로젝트 폴더를 열고 실행합니다. npm 패키지를 별도로 설치할 필요는 없습니다.
 
@@ -47,6 +49,7 @@ Chrome에서 Windows PC 키보드, 마우스, 탭 전환을 확인했고, 터치
 
 ```text
 snake game/
+├── .nojekyll
 ├── AGENTS.md
 ├── PRD (1).md
 ├── README.md
@@ -76,4 +79,6 @@ snake game/
 
 ## 배포 및 라이선스
 
-로컬 실행과 브라우저 검증을 마쳤으며 공개 배포는 예정 단계입니다. UI와 Canvas 도형은 프로젝트에서 직접 제작했습니다. 공개 라이선스는 아직 정해지지 않았습니다.
+GitHub Pages는 공개 저장소의 `main` 브랜치 루트에서 게임을 게시합니다. 공개 HTTPS 주소에서 Chrome으로 시작 버튼, Canvas 렌더링, 10점 획득과 새로고침 후 최고 기록 복원을 확인했습니다. 배포 검증 상세는 [개발 상태](current_status.md)에 기록했습니다.
+
+UI와 Canvas 도형은 프로젝트에서 직접 제작했습니다. 공개 라이선스는 아직 정해지지 않았습니다.
